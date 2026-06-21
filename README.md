@@ -109,7 +109,8 @@ The plugin sends only the **title, URL and published text** of posts/pages to An
 
 ## 👤 Author
 
-**Naman Jain** — PixlForge Automation
+**Naman Jain** — PixlForge Studio
+📧 [info@pixlforgestudio.in](mailto:info@pixlforgestudio.in)
 🔗 [github.com/Namanjain723](https://github.com/Namanjain723)
 
 ## 📄 License
