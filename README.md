@@ -46,11 +46,11 @@ Search engines reward pages that ship structured data (schema.org JSON-LD) — t
 |---|---|
 | 🧠 **AI schema generation** | Sends a page's title, URL and content to Claude → precise schema.org **JSON-LD** (LegalService, Article, FAQPage, Person, LocalBusiness, BreadcrumbList…). |
 | 💰 **Hard monthly budget cap** | Set a USD ceiling; audits pause automatically when reached. Never a surprise bill. |
-| 🛡ï¸ **Always-on safe fallback** | If the budget is hit or the API is unreachable, valid **baseline JSON-LD is still emitted** — your schema never disappears. |
+| 🛡️ **Always-on safe fallback** | If the budget is hit or the API is unreachable, valid **baseline JSON-LD is still emitted** — your schema never disappears. |
 | 📄 **White-label PDF reports** | Branded monthly report (your agency name + logo) emailed to your client automatically. |
 | 📚 **Bulk auditing** | Audit your entire site in one background pass on WP-Cron, fully budget-aware. |
 | 👥 **Operator / Client View** | A simplified, branded screen for clients; full controls for you, the operator. |
-| ðŸ” **Ed25519 licensing** | Domain-locked keys; only the **public** verification key ships with the plugin — the signing key never leaves PixlForge. |
+| 🔐 **Ed25519 licensing** | Domain-locked keys; only the **public** verification key ships with the plugin — the signing key never leaves PixlForge. |
 | 🔒 **Privacy-first** | Only already-public editorial content is sent to the API — never visitor data, accounts, comments or form submissions. |
 
 ---
@@ -62,7 +62,7 @@ Live schema coverage, your monthly AI budget, safe-fallback count, and every pag
 
 ![Dashboard](assets/screenshots/01-dashboard.png)
 
-### ⚙ï¸ Settings — your key, your model, your brand
+### ⚙️ Settings — your key, your model, your brand
 Encrypted API key, model choice, a hard monthly cap, and full white-label (agency name, logo, report recipients).
 
 ![Settings](assets/screenshots/02-settings.png)
@@ -79,7 +79,7 @@ A branded PDF your client receives every month, showing exactly how coverage and
 
 ---
 
-## ðŸ—ï¸ Architecture
+## 🏗️ Architecture
 
 A singleton boot class loads focused modules on `plugins_loaded` — no business logic in the root:
 
